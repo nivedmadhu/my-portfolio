@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d5f07d;
+    justify-content: center;
+    height: 100vh;
+    color: white;
+    align-items: center;
+    display: flex;
+}
+.project_container{
+    background-color:rgba(21, 23, 163, 0.03);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    min-height: 200px;
+    max-height: 400px;
+}
+{
+    color: #a5a6d1;
+}
+.date_input{
+    padding: 10px;
+    border-radius: 5px;
+    background-color: beige;
+    color: rgb(103, 166, 222);
+    width: 80%;
+    border-width: 1px;
+    border-color: azure;
+
+}
+.fetch_result{
+    background-color: blueviolet;
+    color: rgb(11, 197, 33);
+    margin-top: 10px;
+    padding: 10px;
+    width: 40%;
+    border-width: 0px;
+    border-radius: 5px;
+}
